@@ -1,4 +1,28 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+/* Основные переменные темы и размеров */
+:root {
+  color-scheme: dark;
+  --font: 'IBM Plex Mono', monospace;
+  --bg: #000028;
+  --cover: url('../images/cover-image-dark.png');
+  --text: #f1b2ce;
+  --accent: #ff0070;
+  --hero: #db00ff;
+  --heading: #ff0070;
+  --on-accent: #000028;
+  --control: #ff0070;
+  --hover: rgb(255 0 112 / 40%);
+  --rec-display: flex;
+  --edge: 10px;
+  --outer: 40px;
+  --section-gap: 50px;
+  --hero-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --edge: 20px;
+    --outer: 60px;
+    --section-gap: 80px;
+    --hero-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+}
